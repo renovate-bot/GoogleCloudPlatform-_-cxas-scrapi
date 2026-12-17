@@ -125,6 +125,10 @@
          <lastmod>2026-12-17</lastmod>
     </url>
     <url>
+         <loc>https://googlecloudplatform.github.io/cxas-scrapi/latest/cli/app-lock/</loc>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
          <loc>https://googlecloudplatform.github.io/cxas-scrapi/latest/cli/apps/</loc>
          <lastmod>2026-12-17</lastmod>
     </url>
@@ -146,6 +150,10 @@
     </url>
     <url>
          <loc>https://googlecloudplatform.github.io/cxas-scrapi/latest/cli/delete/</loc>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
+         <loc>https://googlecloudplatform.github.io/cxas-scrapi/latest/cli/env/</loc>
          <lastmod>2026-12-17</lastmod>
     </url>
     <url>
@@ -197,6 +205,10 @@
          <lastmod>2026-12-17</lastmod>
     </url>
     <url>
+         <loc>https://googlecloudplatform.github.io/cxas-scrapi/latest/cli/rollback/</loc>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
          <loc>https://googlecloudplatform.github.io/cxas-scrapi/latest/cli/run/</loc>
          <lastmod>2026-12-17</lastmod>
     </url>
@@ -214,6 +226,10 @@
     </url>
     <url>
          <loc>https://googlecloudplatform.github.io/cxas-scrapi/latest/cli/trace/</loc>
+         <lastmod>2026-12-17</lastmod>
+    </url>
+    <url>
+         <loc>https://googlecloudplatform.github.io/cxas-scrapi/latest/cli/workspace/</loc>
          <lastmod>2026-12-17</lastmod>
     </url>
     <url>
